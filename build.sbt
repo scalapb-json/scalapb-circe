@@ -110,8 +110,8 @@ val scalapbCirce = crossProject(JVMPlatform, JSPlatform, NativePlatform)
       scalapb.gen(javaConversions = true, scala3Sources = scalapbScala3Sources.value) -> (Test / sourceManaged).value
     ),
     libraryDependencies ++= Seq(
-      "com.google.protobuf" % "protobuf-java-util" % "4.37.0" % "test",
-      "com.google.protobuf" % "protobuf-java" % "4.37.0" % "protobuf"
+      "com.google.protobuf" % "protobuf-java-util" % "4.37.1" % "test",
+      "com.google.protobuf" % "protobuf-java" % "4.37.1" % "protobuf"
     )
   )
   .jsSettings(
